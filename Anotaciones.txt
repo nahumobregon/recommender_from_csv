@@ -1,0 +1,12 @@
+Local
+.\venv312\Scripts\Activate
+
+Para generar la base de datos Chroma (Training) 
+python pipeline/build_pipeline.py   
+
+Para ejecutar la aplicacion y que use la bd persistente
+streamlit run app/app.py
+
+Docker
+docker build -t anime-recommender .
+docker run -p 8501:8501 --env-file .env anime-recommender

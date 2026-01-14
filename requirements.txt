@@ -1,0 +1,12 @@
+langchain==0.3.14
+langchain-community==0.3.14
+langchain-core==0.3.29
+langchain-groq==0.2.3
+langchain-huggingface==0.1.2
+pydantic<2.10
+typing_extensions==4.12.2
+chromadb
+streamlit
+pandas
+python-dotenv
+sentence-transformers
